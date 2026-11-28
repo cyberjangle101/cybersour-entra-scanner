@@ -1,7 +1,7 @@
 # Fully pinned dependency tree (pip-audit clean on 2026-10-24). Install: pip install -r requirements.txt -c constraints.txt
 certifi==2026.10.23
 cffi==2.1.1
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 cryptography==50.0.2
 idna==3.20
 msal==1.39.0
